@@ -192,8 +192,8 @@ def save_to_excel(df: pd.DataFrame, output_path: str):
 
 def main():
     # Configuration
-    FORBES_PATH = 'forbes_list.csv'
-    RE_PATH = 're_crm.csv'
+    FORBES_PATH = 'forbes_list.csv'    # Source
+    RE_PATH = 're_crm.csv'             # Destination
     OUTPUT_XLSX = 'matches_output.xlsx'
     OUTPUT_CSV = 'matches_output.csv'
     SCORE_CUTOFF = 60  # Minimum matching score (0-100)
